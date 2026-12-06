@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Nishant Kumar — Student at IIT Delhi (CS Minor), Incoming SDE Intern at Amazon. Interested in Algorithm Design, AI, Mathematics, and Competitive Programming." />
+  <title>Nishant Kumar — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <!-- TOP DYNAMIC HERO -->
+    <header class="hero" id="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-content">
+        <h1 class="hero-title" aria-label="Nishant Kumar">
+          <span class="title-sans reveal-text" style="--delay: 0.05s">Nishant</span>
+          <span class="title-serif reveal-text" style="--delay: 0.14s">Kumar</span>
+        </h1>
+
+        <ul class="hero-roles" aria-label="Highlights">
+          <li class="role-item reveal-up" style="--delay: 0.28s">
+            <span class="role-num">(01)</span>
+            <span class="role-label">3rd Year @ IIT Delhi · CS Minor</span>
+          </li>
+          <li class="role-item reveal-up" style="--delay: 0.36s">
+            <span class="role-num">(02)</span>
+            <span class="role-label">Incoming SDE Intern @ Amazon</span>
+          </li>
+          <li class="role-item reveal-up" style="--delay: 0.44s">
+            <span class="role-num">(03)</span>
+            <span class="role-label">Algorithms &amp; AI · Competitive Programmer</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Discreet dynamic mood switcher (auto-cycles by default) -->
+      <div class="mood-bar reveal-up" style="--delay: 0.55s" aria-label="Hero palette mood">
+        <button class="mood-dot is-active" data-mood="0" type="button" title="Warm Terracotta Orange" aria-label="Switch to Warm Orange palette"></button>
+        <button class="mood-dot" data-mood="1" type="button" title="Cool Architectural Grey" aria-label="Switch to Cool Grey palette"></button>
+        <button class="mood-dot" data-mood="2" type="button" title="Mid-Dark Forest Green" aria-label="Switch to Mid-Dark Green palette"></button>
+        <button class="mood-auto is-on" id="mood-auto-btn" type="button" title="Toggle continuous color cycle">Auto</button>
+      </div>
+    </header>
+
+    <!-- LOWER OBSIDIAN BAND -->
+    <main class="lower-band">
+      <nav class="edge-nav" aria-label="Portfolio sections">
+        <button class="edge-link reveal-up" style="--delay: 0.35s" data-overlay="expertise" type="button">
+          <span>Expertise</span>
+        </button>
+      </nav>
+
+      <section class="intro-block" aria-label="Introduction">
+        <p class="intro-text reveal-up" style="--delay: 0.46s">
+          3rd-year student at IIT Delhi pursuing a CS Minor, and an incoming SDE Intern at Amazon.
+          Driven by algorithm design, deterministic AI, applied mathematics, and competitive programming —
+          always learning, exploring, and growing.
+        </p>
+
+        <button class="say-hi-btn reveal-up" style="--delay: 0.56s" data-overlay="contact" type="button">
+          <span>Say Hi!</span>
+        </button>
+      </section>
+
+      <footer class="profile-links reveal-up" style="--delay: 0.64s" aria-label="External profiles">
+        <a href="https://github.com/nishantprime" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span class="link-sep" aria-hidden="true">/</span>
+        <a href="https://www.linkedin.com/in/nishantkumarprime" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span class="link-sep" aria-hidden="true">/</span>
+        <a href="https://codeforces.com/profile/nishantprime" target="_blank" rel="noopener noreferrer">Codeforces</a>
+        <span class="link-sep" aria-hidden="true">/</span>
+        <a href="https://leetcode.com/u/nishantprime/" target="_blank" rel="noopener noreferrer">LeetCode</a>
+        <span class="link-sep" aria-hidden="true">/</span>
+        <a href="mailto:nishantkumarprime@gmail.com">Email</a>
+      </footer>
+    </main>
+  </div>
+
+  <!-- OVERLAY: EXPERTISE -->
+  <div class="overlay" id="overlay-expertise" role="dialog" aria-modal="true" aria-labelledby="expertise-title" hidden>
+    <div class="overlay-backdrop" data-close></div>
+    <div class="overlay-panel">
+      <div class="overlay-header">
+        <div>
+          <span class="overlay-kicker">(01) Focus Areas</span>
+          <h2 class="overlay-title" id="expertise-title">Areas of <em>Expertise</em></h2>
+        </div>
+        <button class="overlay-close" type="button" data-close aria-label="Close Expertise">
+          <span>Close</span>
+          <span class="close-key">ESC</span>
+        </button>
+      </div>
+
+      <p class="overlay-subtitle">
+        Core disciplines I study, build with, and keep refining as a 3rd-year undergraduate at IIT Delhi.
+      </p>
+
+      <div class="expertise-list">
+        <div class="expertise-row">
+          <span class="exp-num">(01)</span>
+          <div class="exp-body">
+            <h3>Algorithm Design &amp; Competitive Programming</h3>
+            <p>Graph algorithms, dynamic programming, greedy invariants, advanced data structures, and fast problem decomposition under strict time and memory bounds on Codeforces and LeetCode.</p>
+          </div>
+        </div>
+
+        <div class="expertise-row">
+          <span class="exp-num">(02)</span>
+          <div class="exp-body">
+            <h3>Deterministic AI &amp; Machine Learning</h3>
+            <p>Exploring deterministic AI systems, reproducible inference, grounded reasoning, and machine learning pipelines where predictability, structure, and mathematical rigor stay central.</p>
+          </div>
+        </div>
+
+        <div class="expertise-row">
+          <span class="exp-num">(03)</span>
+          <div class="exp-body">
+            <h3>Applied Mathematics &amp; Number Theory</h3>
+            <p>Modular arithmetic, prime and multiplicative structures, combinatorics, probability, and linear algebra — applying mathematical tools directly to algorithmic optimization and quantitative modeling.</p>
+          </div>
+        </div>
+
+        <div class="expertise-row">
+          <span class="exp-num">(04)</span>
+          <div class="exp-body">
+            <h3>Software Engineering &amp; CS Minor @ IIT Delhi</h3>
+            <p>Writing clean, modular, and resilient software as a 3rd-year CS Minor student, preparing to build production systems at scale as an incoming SDE Intern at Amazon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERLAY: SAY HI / CONTACT -->
+  <div class="overlay" id="overlay-contact" role="dialog" aria-modal="true" aria-labelledby="contact-title" hidden>
+    <div class="overlay-backdrop" data-close></div>
+    <div class="overlay-panel overlay-panel--compact">
+      <div class="overlay-header">
+        <div>
+          <span class="overlay-kicker">(02) Connect</span>
+          <h2 class="overlay-title" id="contact-title">Say <em>Hi!</em></h2>
+        </div>
+        <button class="overlay-close" type="button" data-close aria-label="Close Contact">
+          <span>Close</span>
+          <span class="close-key">ESC</span>
+        </button>
+      </div>
+
+      <p class="overlay-subtitle">
+        Always glad to talk algorithms, AI, mathematics, or new engineering ideas.
+      </p>
+
+      <div class="contact-email-box">
+        <div>
+          <span class="contact-label">Direct Email</span>
+          <a class="contact-email-link" href="mailto:nishantkumarprime@gmail.com">nishantkumarprime@gmail.com</a>
+        </div>
+        <div class="contact-actions">
+          <button class="copy-btn" id="copy-email-btn" type="button" data-email="nishantkumarprime@gmail.com">Copy</button>
+          <a class="mail-btn" href="mailto:nishantkumarprime@gmail.com">Open Mail</a>
+        </div>
+      </div>
+
+      <div class="social-grid">
+        <a class="social-card" href="https://github.com/nishantprime" target="_blank" rel="noopener noreferrer">
+          <span class="social-name">GitHub</span>
+          <span class="social-handle">@nishantprime ↗</span>
+        </a>
+        <a class="social-card" href="https://www.linkedin.com/in/nishantkumarprime" target="_blank" rel="noopener noreferrer">
+          <span class="social-name">LinkedIn</span>
+          <span class="social-handle">/in/nishantkumarprime ↗</span>
+        </a>
+        <a class="social-card" href="https://codeforces.com/profile/nishantprime" target="_blank" rel="noopener noreferrer">
+          <span class="social-name">Codeforces</span>
+          <span class="social-handle">@nishantprime ↗</span>
+        </a>
+        <a class="social-card" href="https://leetcode.com/u/nishantprime/" target="_blank" rel="noopener noreferrer">
+          <span class="social-name">LeetCode</span>
+          <span class="social-handle">/u/nishantprime ↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./shader.js"></script>
+  <script src="./main.js"></script>
+</body>
+</html>
