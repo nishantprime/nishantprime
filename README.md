@@ -2,7 +2,7 @@
 
 🌱 I’m currently learning Deterministic AI.
 
-Checkout my github pages site - https://nishantprime.me/
+Checkout my portfolio - https://nishantprime.me/
 
 <!--
 **nishantprime/nishantprime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
