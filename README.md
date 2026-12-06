@@ -1,13 +1,8 @@
 ## Hello Everyone 👋
 
-I am a college student, striving to set my foot in programming.
+🌱 I’m currently learning Deterministic AI.
 
-
-
-
-🌱 I’m currently learning Machine Learning and ai.
-
-Checkout my github pages site - https://nishantprime.github.io/
+Checkout my github pages site - https://nishantprime.me/
 
 <!--
 **nishantprime/nishantprime** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
